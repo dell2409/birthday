@@ -1,0 +1,9 @@
+.celebration-embed { padding: 40px; display:flex; align-items:center; justify-content:center; min-height:60vh; }
+.slides-container { text-align:center; }
+.slide-icon { font-size:48px; }
+.slide-text { font-size:22px; margin:12px 0; }
+.next-button { background:#f04299;color:white;border:none;padding:10px 18px;border-radius:999px }
+.celebration-buttons { text-align:center }
+.buttons-grid { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:12px }
+.action-button { background:#ffd1dc;border:none;padding:10px 14px;border-radius:10px }
+.lights-on { background: linear-gradient(135deg,#1a0a1f,#2d1b3d); color:white }
